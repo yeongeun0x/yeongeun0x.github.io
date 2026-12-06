@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yeongeun Uploader</title>
+<style>body{margin:0;font:16px/1.6 system-ui,sans-serif;color:#111;background:#fff}main{max-width:760px;margin:0 auto;padding:40px 20px}
+h1{font-size:34px;margin:0 0 8px;border-top:8px solid #111;padding-top:16px}h2{font-size:21px;margin-top:28px}
+nav{display:flex;gap:20px;font-weight:600;margin:12px 0 24px}a{color:#111;text-decoration-color:#e4002b;text-underline-offset:3px}
+.meta{color:#555;font-size:14px}</style></head><body><main>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Yeongeun Uploader</h1>
+<p>Yeongeun Uploader is a private desktop program that runs only on my own Windows PC. It schedules and posts my own finished videos and posts to my own accounts on YouTube, TikTok, Instagram, Threads and Blogger. It has one user: me, the owner of those accounts. It is not offered to anyone else.</p>
+<h2>How it works</h2>
+<ol>
+<li>I place a finished, reviewed video of my own in a local folder, with a text file holding the title, caption and publish time.</li>
+<li>At the publish time the program sends the video and caption to my own account through each platform's official API (YouTube Data API, TikTok Content Posting API, Instagram Graph API, Threads API, Blogger API).</li>
+<li>It reads the post back to confirm it was accepted, writes the post ID to a local log and moves the folder to "done". A failed upload is never retried automatically, so duplicates are not created.</li>
+</ol>
+<h2>TikTok</h2>
+<p>The program signs in with TikTok Login Kit (desktop, PKCE) only to my own TikTok accounts and uses the scopes <code>user.info.basic</code> and <code>video.publish</code> / <code>video.upload</code> to post my own videos. Before posting it reads creator info to respect the account's privacy options and posting limits.</p>
+<p>Policies: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+<p class="meta">Owner: individual creator Yeongeun (YouTube @0xyeongeun, @YeongeunResearch; TikTok, Instagram and Threads accounts of the same creator) · Contact: yeongeun0x@gmail.com · Last updated: 7 December 2026</p>
+</main></body></html>
